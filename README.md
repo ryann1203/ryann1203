@@ -1,10 +1,9 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=160&section=header&text=Welcome%20to%20Jiwoo's%20Github&fontSize=40&fontAlign=50&fontAlignY=40" width="100%" />
 
-## 🎓 안녕하세요! 김지우입니다.
+## 🌱 안녕하세요! 김지우입니다.
 
-- 일상의 불편을 줄이는 서비스를 만드는 것에 관심이 있습니다.
-- 컴퓨터공학을 전공하며, 다양한 백엔드 서비스를 개발하고 운영했습니다.
-- 데이터 정합성과 서비스 안정성을 중요하게 생각합니다.
+- 일상의 불편을 줄이는 서비스를 만드는 일에 관심이 있습니다.
+- 다양한 백엔드 서비스를 개발하고 운영했으며, 데이터 정합성과 서비스 안정성을 중요하게 생각합니다.
 
 <br>
 
@@ -31,19 +30,27 @@
 
 - 학습 로그·정확도 시각화와 예측 결과 다운로드를 제공하는 대시보드 구현
 - 모델 업데이트 선별·압축으로 **통신 비용 약 70~85% 절감**<br>
-🎉 **최우수상** - 2025년 가을 IoT S.M.A.R.T. 토너먼트  
+🎉 **최우수상** - 2025년 가을 동국대학교 IoT S.M.A.R.T. 토너먼트  
 🎉 **사업단장상** - CO-SHOW 2025 IoT·AI 혁신 챌린지  
-🎉 **우수상** - 2025년 봄 IoT S.M.A.R.T. 토너먼트
+🎉 **우수상** - 2025년 봄 동국대학교 IoT S.M.A.R.T. 토너먼트
 
 <br>
 
 ## 🏢 Experience
 
-**2025.01 - 2025.02 | IBK기업은행 디지털 직무 인턴**
+- 2022.03 - 2027.02 | 동국대학교 컴퓨터공학전공
+- 2025.01 - 2025.02 | IBK기업은행 디지털 인턴
 
 
 <br>
 
 ## 📨 Contact Me
-- [oxford1203@gmail.com](mailto:oxford1203@gmail.com)
+<p align="center">
+  <a href="https://ryann1203.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="포트폴리오" />
+  </a>
+  <a href="mailto:oxford1203@gmail.com">
+    <img src="https://img.shields.io/badge/oxford1203@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="이메일" />
+  </a>
+</p>
 
